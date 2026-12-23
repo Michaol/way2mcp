@@ -1,5 +1,7 @@
 # way2mcp
 
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-254cc4)](./LICENSE)
+
 [中文](./README.zh-CN.md)
 
 ## Changelog
@@ -333,4 +335,4 @@ tests/
 
 ## License
 
-MIT
+[MITNC-1.0](./LICENSE) (modifications by Michaol; original upstream work Copyright (c) 2024 Supercorp under MIT, see [LICENSE](./LICENSE))

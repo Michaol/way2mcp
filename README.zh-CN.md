@@ -1,5 +1,7 @@
 # way2mcp
 
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-254cc4)](./LICENSE)
+
 [English](./README.md)
 
 ## 更新日志
@@ -333,4 +335,4 @@ tests/
 
 ## 许可证
 
-MIT
+[MITNC-1.0](./LICENSE)（Michaol 的修改与新增部分；上游原始代码版权归 Supercorp 所有，沿用 MIT 协议，详见 [LICENSE](./LICENSE)）
